@@ -1,4 +1,5 @@
 ---
+draft: true
 id: set-up-intercompany-channel
 summary:
   - "Open **Academic Management ▸ Setup ▸ Intercompany journal** and click **New**."

@@ -464,11 +464,47 @@ Common problems in Dynamics 365 Finance & Operations and how to resolve them. Us
 
 ## Intercompany Transactions
 
+### The credit transfer cannot be started
+
+**Cause** — The student account has no open credit transaction other than advance tax invoices or advance tax reversals.
+
+**Fix** — Review **Customer transactions** and confirm there is an open credit outside the advance tax posting profile. If only advance tax transactions are open, the transfer cannot be started.
+
+### A destination school or student account is missing
+
+**Cause** — The transfer destination is not valid for the selected transfer type, or the student account does not have the destination school required for a student transfer.
+
+**Fix** — Check the **Destination school** field and receiving **Student account** in the **Transfer Customer Credit** dialog. For a sibling transfer, select a sibling from the lookup. For a student transfer, confirm the destination account belongs to the same party.
+
+### The intercompany journal setup is missing
+
+**Cause** — There is no intercompany journal configuration for the selected sending and receiving schools.
+
+**Fix** — Ask an administrator to add the originating and destination company configuration under **Academic Management ▸ Setup ▸ Intercompany journal**. Confirm the journal names, credit and debit accounts and posting profiles are configured for the school pair.
+
+### Automatic settlement is not moving the credit
+
+**Cause** — **Auto settle prepayments** is not set to **Yes**, or the transactions do not match by FeeHead and posting profile type.
+
+**Fix** — Set **Auto settle prepayments** to **Yes** in Fee schedule parameters. Confirm each transaction has a valid FeeHead and that advance tax transactions are settling only with advance tax transactions. If no match is found, settle the transactions manually.
+
+### An advance tax invoice and reversal remain open
+
+**Cause** — The invoice and reversal do not share the required FeeHead or advance tax posting profile, or automatic settlement is disabled.
+
+**Fix** — Confirm the same FeeHead and advance tax posting profile are used, and set **Auto settle prepayments** to **Yes**. If they remain open, settle the voucher and its **Cancel** reversal manually.
+
+### No email notification is sent
+
+**Cause** — The transfer email template or the receiving school's email address with purpose **Transfer** is missing.
+
+**Fix** — Ask an administrator to configure the **Transfer credit balance to contact** email template in Accounts receivable parameters and add the receiving school's **Transfer** email address. The transfer is not rolled back when email setup is missing.
+
 ### A credit balance transfer cannot be completed for a student moving between schools
 
-**Cause** — The student may have advanced tax invoices still outstanding, or the Destination school field on the student record has not been populated by the CE system.
+**Cause** — The account may have no open credit outside advance tax transactions, or the Destination school field on the student record is missing or invalid.
 
-**Fix** — Cancel any outstanding advanced tax invoices before attempting the transfer. Confirm the Destination school field is populated under Other Information on the student record. If the field is blank, verify the transfer has been initiated in CE and that the integration is functioning correctly.
+**Fix** — Open Customer transactions and confirm that at least one open credit can be transferred. For a student transfer, confirm the Destination school field is populated under Other Information on the student record and that the destination account belongs to the same party.
 
 ### The intercompany transfer journals aren't generating in both schools
 

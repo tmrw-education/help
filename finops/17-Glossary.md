@@ -8,6 +8,7 @@ Terms used across Dynamics 365 Finance & Operations and this guide.
 
 | Term | Definition |
 |---|---|
+| Automatic settlement | A settlement process that matches open transactions from opposite sides of the ledger by FeeHead and posting profile type. It settles advance tax transactions only with advance tax transactions and other transactions only with non-advance-tax transactions. |
 | Academic Attributes | A flag on a trade agreement journal that enables academic-specific pricing. When selected, trade agreement lines can be set by academic year, curriculum, and stream — differentiating academic fee pricing from standard item pricing. |
 | Academic Enrolment | A record in Academic Management that holds a student's active enrolment details, including academic year, effective date, expiration date, and fee and charge interval. Used as the primary filter for fee generation batches. |
 | Academic Management | The primary module within Dynamics 365 F&O used to manage student-related financial processes, including fee generation, scholarships, visa management, and enrolment transactions. |
@@ -15,6 +16,7 @@ Terms used across Dynamics 365 Finance & Operations and this guide.
 | Action Pane | The toolbar displayed at the top of any page or module in F&O. It contains contextual buttons such as Back, Save/Edit, and New, and remains consistent regardless of which page is open. |
 | Advance Payment | A payment collected for future term invoices before they fall due. Processed through the Cashier Receipt form using a co-branded method of payment. The system calculates applicable discounts based on the Advanced Discount Policy and generates a prepayment invoice per term covered. |
 | Advance Tax Invoice | A tax invoice generated against a fee payer's open proforma invoice before full payment is received. Used when a family requests a formal invoice ahead of settlement, for example for employer reimbursement or government funding purposes. |
+| Advance Tax Reversal | A negative free text invoice generated when a credit transfer reverses an advance tax invoice. The reversal carries a description beginning with Cancel and is settled against the original advance tax invoice. |
 | Advanced Discount Policy | A configuration that defines the discount rates applied when a fee payer makes an advance payment covering multiple terms. The discount rate is determined by the number of terms paid, and is triggered through the co-branded payment method in the Cashier Receipt form. |
 | AI | Artificial intelligence. The tmrw platform runs AI agents alongside F&O. |
 | Application Fee | A pre-admission fee charged when a student submits an enrolment application. Configured as a pre-admission type and typically processed as a general journal or sales order depending on whether a student record exists at the time of payment. |
