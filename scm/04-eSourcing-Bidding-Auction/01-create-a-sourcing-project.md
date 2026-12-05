@@ -7,7 +7,7 @@ summary:
   - "Set the close date, review the invitation in **Project messages**, and click **Publish**."
 keywords: [create sourcing project, RFP, RFQ, request for proposal, request for quotation, esourcing, purchase requisition, invite vendors, publish sourcing project, new project, create RFQ, new RFP, project messages, invitation email]
 video:
-  youtube:
+  youtube: https://youtu.be/srnj_g48rpM
   bunny:
 ---
 
