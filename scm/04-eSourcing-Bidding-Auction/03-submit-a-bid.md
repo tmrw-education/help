@@ -6,7 +6,7 @@ summary:
   - "Click **Submit** to submit the bid."
 keywords: [submit bid, vendor bid, participate in RFQ, RFQ vendor, vendor sourcing, submit quotation, enter price, vendor participation, esourcing vendor, complete bid, vendor projects, vendor RFQ, bid submission, vendor guide, vendor support]
 video:
-  youtube:
+  youtube: https://youtu.be/XzkpfKv2WhA
   bunny:
 ---
 
