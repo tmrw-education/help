@@ -6,7 +6,7 @@ summary:
    - "Approve the contract and send it to the business team or the vendor."
 keywords: [approving a contract, contract approval, legal contract, contract legal review, legal review contract, legal contract check]
 video:
-   youtube:
+   youtube: https://youtu.be/af7s008z2K8
    bunny:
 ---
 
