@@ -7,7 +7,7 @@ summary:
    - "Approve the contract."
 keywords: [vendor login, vendor contract, vendor counteroffer, vendor counter offer, vendor modified contract, vendor contract approval]
 video:
-   youtube:
+   youtube: https://youtu.be/6EEJepXWxys
    bunny:
 ---
 
