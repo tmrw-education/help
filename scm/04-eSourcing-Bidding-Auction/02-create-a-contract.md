@@ -6,13 +6,13 @@ summary:
   - "Open the vendor's **Approved bids**, select the awarded project, and click **Create new contract**."
 keywords: [compare quotations, award vendor, create contract, approve quotations, esourcing award, sourcing contract, vendor bid comparison, award sourcing project, contract from RFP, contract from RFQ, awarded bid]
 video:
-  youtube:
+  youtube: https://youtu.be/6vQ9CNN-3nI
   bunny:
 ---
 
 # Compare Quotations and Create a Contract
 
-Once vendors have submitted their bids, you review all submissions side by side, award the project to the chosen vendor, and create the contract. Awarding closes the project, and the resulting contract is created in **D365 F&O**.
+Once vendors submit their bids, review all submissions side by side, award the project to the chosen vendor, and create the contract. Awarding closes the project, and the resulting contract is created in **D365 F&O**.
 
 1. Review submitted bids
 
@@ -22,7 +22,7 @@ Once vendors have submitted their bids, you review all submissions side by side,
 
 2. Award the project
 
-   On the **Approve Quotations** page, select the winning vendor, click **Award items to vendor +**, then click **Confirm**. Attach the risk assessment document if required, then approve the award. If there isn't a clear winner or further details are needed, you can click the **Next Round** button to open an auction.
+   On the **Approve Quotations** page, select the winning vendor, click **Award items to vendor +**, then click **Confirm**. Attach the risk assessment document if required, then approve the award. If there isn't a clear winner or you need more details, click the **Next Round** button to open an auction.
 
    > **Note:** Awarding closes the project. The status changes to closed and awarded, and this cannot be undone.
 
@@ -37,10 +37,10 @@ Once vendors have submitted their bids, you review all submissions side by side,
    - **Price Bid** — upload the items and their prices. These are created from the purchase requisition lines or imported from an Excel sheet.
    - **Service providers** — select the vendors, or prospective vendors, the contract applies to.
    - **Collaboration** *(optional)* — add any users who will work on the contract with you and set their access level.
-   - **Assessments** *(optional)* — select the company type, then choose the required assessments. The assessments that apply depend on the company type.
+   - **Assessments** *(optional)* — select the company type, then choose the required assessments. The applicable assessments depend on the company type.
    - **Schedule** — set the date and time the request for proposal (RFP) or auction is scheduled to run, along with the end date.
    - **Project messages** — the email communication sent to vendors and its related details are captured here.
-   - **Review and publish** — check the details and publish the RFP or auction so vendors are notified. The timer is set and the countdown begins after this stage.
+   - **Review and publish** — check the details and publish the RFP or auction so vendors are notified. The timer is set, and the countdown begins after this stage.
    - **Overview** — review the project summary and the vendor details carried across from the awarded sourcing project.
    - **Event communication** — review the notifications and correspondence for this event.
    - **View quotations** — compare each vendor's submitted price and terms side by side.
