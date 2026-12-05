@@ -6,7 +6,7 @@ summary:
    - "Select the contract manager and **Submit to Contract Manager**."
 keywords: [generate a contract, starting a contract, initiating a contract, contract initiator, contract management, new contract, creating a new contract]
 video:
-   youtube:
+   youtube: https://youtu.be/SIuqZ-cHmsA
    bunny:
 ---
 
