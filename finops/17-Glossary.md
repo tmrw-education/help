@@ -83,11 +83,13 @@ Terms used across Dynamics 365 Finance & Operations and this guide.
 | Fee Category | A classification assigned to fee items (e.g., sessional classes, events) used to group and organise fees within the system. |
 | Fee Generation Reconciliation Report | A report available within a fee schedule batch that summarises how many fee payer accounts and students were included in the batch run. Used to validate that the batch captured the expected student cohort before or after posting. |
 | Fee Head | A financial dimension value used to classify the type of fee (e.g., tuition, activity) for reporting and general ledger purposes. Used in split billing, intercompany transfers, and financial check thresholds. |
+| FeeHead | The configured financial dimension value that identifies the fee type on a customer transaction. Automatic settlement matches credits and debits only when they have the same FeeHead. |
 | Fee Master List Template | A configuration in Academic Management that defines which fee items are synced from D365 F&O to the CE system for inclusion in student offer letters. Each template is linked to one or more academic year records. |
 | Fee Payer | The individual or entity financially responsible for a student's fees (e.g., a parent or guardian). A student may have multiple fee payers with split billing responsibilities. |
 | Fee Schedule Batch | A batch record generated when fee invoices are created. Used to track, review, and post fee invoices for groups of students. |
 | Fee Schedule Template | A reusable template that defines the fee items, billing intervals, conditions, and discounts to be applied when generating student invoices. |
 | Fee Type | A configuration used for miscellaneous receipts that defines the default general ledger account and tax postings for a given type of income (e.g., transport fee, security deposit). When selected in the Cashier Receipt form, the system automatically populates the account, description, and sales tax group. |
+| FIFO | First-in, first-out. Credits are processed from oldest to newest, and each credit settles the oldest matching open debit first. |
 | Financial Check Override | A toggle on a student record that, when enabled, instructs the system to bypass the financial balance check for that student during the next reenrolment poll. Requires a reason code to create an audit record. |
 | Financial Check Threshold | A monetary amount configured per fee head under Fee Schedule Parameters. If a student's outstanding balance for a fee head meets or exceeds the threshold, they are blocked from reenrolment. |
 | Forfeit | The process of retaining an enrolment deposit that would otherwise be refundable, typically when a student does not proceed with enrolment. |

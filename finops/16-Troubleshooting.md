@@ -484,9 +484,33 @@ Common problems in Dynamics 365 Finance & Operations and how to resolve them. Us
 
 ### Automatic settlement is not moving the credit
 
-**Cause** — **Auto settle prepayments** is not set to **Yes**, or the transactions do not match by FeeHead and posting profile type.
+**Cause** — **Auto settle prepayments** is not enabled, the FeeHead or posting profile does not match, or the credit is marked on an unposted cashier receipt.
 
-**Fix** — Set **Auto settle prepayments** to **Yes** in Fee schedule parameters. Confirm each transaction has a valid FeeHead and that advance tax transactions are settling only with advance tax transactions. If no match is found, settle the transactions manually.
+**Fix** — Set **Auto settle prepayments** to **Yes** in Fee schedule parameters and confirm the FeeHead dimension name is filled in. Compare the customer, FeeHead and posting profile on the credit and debit vouchers. Post or delete the unposted cashier receipt if it has marked the transaction. If no eligible matching debit exists, the credit remains open.
+
+### The menu item is not visible
+
+**Cause** — The user does not have the Academic management admin role or the **GT_AutoSettleFeeHeadMaintain** privilege.
+
+**Fix** — Ask a system administrator to assign the Academic management admin role. Confirm the menu item is available under **Academic management** ▸ **Periodic tasks**.
+
+### A voucher is counted as skipped
+
+**Cause** — The voucher has no FeeHead, is on a posting profile outside General, Prepayment or advance tax, or is already marked for settlement elsewhere.
+
+**Fix** — Add or correct the FeeHead, correct the posting profile, or post or delete the receipt that marked the transaction. The next run picks up the voucher when it becomes eligible.
+
+### A voucher could not be settled
+
+**Cause** — Another process was updating the same customer, or the settlement encountered a deadlock or update conflict.
+
+**Fix** — Review the batch log message immediately before the failed voucher line. The task retries deadlocks and update conflicts up to three times. If the problem repeats, move the batch start time away from other customer update processes.
+
+### The first settlement run takes too long
+
+**Cause** — The first run processes the full open backlog for the selected customers.
+
+**Fix** — First test with a few customer accounts in UAT. In large production schools, split the run into several batch jobs using customer account ranges.
 
 ### An advance tax invoice and reversal remain open
 
