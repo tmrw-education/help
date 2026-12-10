@@ -10,5 +10,6 @@ Use the sidebar to find help by topic, or use the search bar to find what you ne
 
 ## Browse by topic
 
-{/* Hidden until write-back pages are validated and published. */}
+{/* Hidden until write-back pages are validated and published.
 - **[Write-back of unclaimed fee advances](./16-Write-Back/03-create-write-back-proposals.md)**: create, review and post proposals for eligible student credits and advance tax.
+*/}
