@@ -551,3 +551,73 @@ Common problems in Dynamics 365 Finance & Operations and how to resolve them. Us
 **Cause** — Deferral schedules may not have been configured for the relevant fee items, or all eligible lines may have already been recognised for the period.
 
 **Fix** — Navigate to **Subscription billing** ▸ **Revenue and expense deferrals** ▸ **All deferral schedules** and confirm deferral schedules exist for the relevant invoices. If schedules exist but lines have already been recognised, no further action is required for that period.
+
+---
+
+## Write-back
+
+### Enter a valid duration for writeback
+
+**Cause** — The **Aging write-back** value is blank, zero or negative.
+
+**Fix** — Enter a positive number of days in **Aging write-back**.
+
+### The write-back number sequence is not set up
+
+**Cause** — No number sequence is assigned to the write-back proposal ID.
+
+**Fix** — Open **Academic management** ▸ **Setup** ▸ **Fee schedule parameters** and assign a number sequence for **Write-back ID**.
+
+### The advance tax posting profile is not set up
+
+**Cause** — The advance tax posting profile is blank in Accounts receivable parameters.
+
+**Fix** — Open **Accounts receivable** ▸ **Setup** ▸ **Accounts receivable parameters**. On **Ledger and sales tax**, enter the advance tax posting profile.
+
+### The write-back invoice template is missing
+
+**Cause** — **Write-back invoice template** is blank in Fee schedule parameters, or the selected template has no lines or main account.
+
+**Fix** — Open **Fee schedule parameters** and select the write-back template. Confirm that the template has a line with the other income main account.
+
+### Automatic settlement is not enabled
+
+**Cause** — **Automatic settlement of prepayments** is off in Fee schedule parameters.
+
+**Fix** — Set **Automatic settlement of prepayments** to **Yes** before posting.
+
+### The item sales tax group cannot be determined
+
+**Cause** — No matching fee type has a write-back item sales tax group, and the write-back template line has no item sales tax group.
+
+**Fix** — Check the FeeHead on the credit transaction, set **Write-back item sales tax group** on the matching fee type, and add a fallback item sales tax group on the template line.
+
+### A transaction has no FeeHead
+
+**Cause** — The original transaction is missing the configured FeeHead financial dimension.
+
+**Fix** — Correct the FeeHead dimension on the source transaction, or remove the line from the Created proposal.
+
+### A credit has no matching advance tax FeeHead
+
+**Cause** — The student has advance tax invoices, but none has the same FeeHead as the credit voucher.
+
+**Fix** — Compare the FeeHead on the credit with the student's advance tax invoices and correct the source transaction dimension or proposal line.
+
+### A write-back invoice could not be fully settled
+
+**Cause** — No open transaction with the same FeeHead and matching posting profile group was available.
+
+**Fix** — Check the FeeHead and posting profile of the original transaction. Ensure a matching open transaction exists, then post the remaining Created line again.
+
+### The proposal contains a transaction that is no longer open
+
+**Cause** — The transaction was settled after the proposal was created.
+
+**Fix** — Remove the line, or cancel the proposal and create a new proposal.
+
+### The write-back line cannot find a valid main account
+
+**Cause** — The write-back template line has no valid main account, or the package is an earlier version that does not retain the account correctly.
+
+**Fix** — Check the write-back template line and enter a valid other income main account. Use package v9 or later.
