@@ -49,7 +49,6 @@ Use this task to find eligible students and capture their outstanding credit bal
 
    With **Status** set to **Created**, open each proposal and review the Transactions grid. Check **FeeHead validated** and **Error message** before posting.
 
-   {/* SCREENSHOT: Review and process write-back proposals as a finance administrator. Crop to the proposal grid and transactions grid. Mark FeeHead validated and Error message. */}
-   ![The write-back proposal and transaction grids](./images/finops-create-write-back-proposals-2.png)
+   ![The write-back proposal and transaction grids](./images/create-write-back-proposals-2.png)
 
 A transaction already added to another write-back proposal with status Created is skipped. Remove or fix validation failures before posting. Cancel a proposal you do not intend to post.
