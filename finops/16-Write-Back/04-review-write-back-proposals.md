@@ -13,7 +13,7 @@ video:
 
 # Review write-back proposals
 
-Use the review form to check proposal totals and transaction lines, and to remove or cancel proposals that are not ready to post.
+Use the review form to check proposal totals and transaction lines, and remove or cancel proposals that are not ready to post.
 
 1. Find the proposal
 
@@ -23,8 +23,7 @@ Use the review form to check proposal totals and transaction lines, and to remov
 
    Set **Status** to **Created**, **Posted**, **Cancelled** or **All**. The list refreshes as soon as you change the status.
 
-   {/* SCREENSHOT: Review and process write-back proposals as a finance administrator. Crop to Status, filter box and proposal grid. */}
-   ![The write-back proposal review form](./images/finops-review-write-back-proposals-1.png)
+   ![The write-back proposal review form](./images/review-write-back-proposals-1.png)
 
 2. Reconcile the proposal
 
@@ -42,7 +41,7 @@ Use the review form to check proposal totals and transaction lines, and to remov
 
    To remove a transaction, select the line and delete it. This is allowed only when the proposal and transaction line are both in **Created** status.
 
-   Select one or more proposals and choose **Cancel** to change them from **Created** to **Cancelled**. A proposal with posted transactions cannot be cancelled.
+   Select one or more proposals and choose **Cancel** to change them from **Created** to **Cancelled**. You cannot cancel a proposal with posted transactions.
 
    The **Delete** button is available only for proposals in **Created** status. It is unavailable for Posted or Cancelled proposals.
 
