@@ -21,7 +21,7 @@ Use this task to post the remaining Created transactions and automatically settl
 
    The review form posts only the proposals you selected.
 
-   ![The Post write-back proposals dialog](./images/finops-post-write-back-proposals-1.png)
+   ![The Post write-back proposals dialog](./images/post-write-back-proposals-1.png)
 
 2. Set the posting date
 
@@ -67,3 +67,5 @@ Use this task to post the remaining Created transactions and automatically settl
    When all lines for a write-back ID are posted, the proposal changes to **Posted** and shows the posting date and the user who posted it.
 
    If any line fails, the proposal remains **Created**. Fix the cause and run the task again. Only the remaining Created lines are posted.
+
+   ![A quick check for successful write-back posting, the line is found under Posted](./images/post-write-back-proposals-2.png)
