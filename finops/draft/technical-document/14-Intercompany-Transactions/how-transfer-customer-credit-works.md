@@ -21,7 +21,7 @@ The Transfer Customer Credit function moves open credit without a manual journal
    - **Sibling transfer**: moves credit to an active sibling account in the same or another school.
    - **Reclassify FeeHead**: moves credit to another FeeHead on the same student's account.
 
-   In a **Student transfer**, the destination school and account are determined by the destination school and party match. In a **Sibling transfer**, the receiving account and school come from the sibling you select. In a **Reclassify FeeHead** transfer, the sending and receiving account is the same account.
+   In a **Student transfer**, the destination school and account are determined by the destination school and party match. In a **Sibling transfer**, the receiving account and school come from the sibling you select. In a **Reclassify FeeHead** transfer, the sending and receiving accounts are the same account.
 
 2. Understand the posting sequence
 
@@ -35,13 +35,10 @@ The Transfer Customer Credit function moves open credit without a manual journal
 
    A new advance tax invoice is created only after automatic settlement leaves a remaining credit. It is created for sibling transfers in the same school and reclassification transfers, but not for student transfers or sibling transfers to another school.
 
-   {/* SCREENSHOT: Transfer credit balance for confirmation screen. Crop to the marked credit lines and advance tax invoice lines. */}
-   ![The confirmation screen showing how the selected credits and advance tax invoices participate in the transfer](./images/finops-how-transfer-customer-credit-works-1.png)
-
 3. Understand automatic settlement
 
    Automatic settlement runs only when **Auto settle prepayments** is set to **Yes** in Fee schedule parameters. It matches opposite-sign transactions by FeeHead, from oldest to newest.
 
    Advance tax transactions settle only with advance tax transactions. Other transactions settle only with non-advance-tax transactions, and prepayments are excluded. A partial settlement closes the smaller amount and leaves the remaining amount open.
 
-   For a remaining sibling or reclassified credit, the system creates an advance tax invoice after the final settlement attempt. If the credit is fully settled, no advance tax invoice is created.
+   For a remaining sibling or reclassified credit, the system creates an advance tax invoice after the final settlement attempt. If the credit is fully settled, the system does not create an advance tax invoice.
