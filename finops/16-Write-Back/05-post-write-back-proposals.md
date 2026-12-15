@@ -4,7 +4,7 @@ id: post-write-back-proposals
 summary:
   - "Enter a posting date in an open ledger period and post only selected Created proposals."
   - "Credit balances create positive write-back invoices and advance tax creates negative reversals."
-  - "Each transaction posts separately and settlement must fully match the transaction before it is accepted."
+  - "Each transaction posts separately, and settlement must fully match the transaction before it is accepted."
 keywords: [post write-back proposals, write-back free text invoice, advance tax reversal, automatic settlement, posting date]
 video:
   youtube:
@@ -13,7 +13,7 @@ video:
 
 # Post write-back proposals
 
-Use this task to post the remaining Created transactions and settle their write-back invoices automatically.
+Use this task to post the remaining Created transactions and automatically settle their write-back invoices.
 
 1. Open the posting task
 
@@ -21,7 +21,6 @@ Use this task to post the remaining Created transactions and settle their write-
 
    The review form posts only the proposals you selected.
 
-   {/* SCREENSHOT: Post write-back proposals dialog as a finance administrator. Crop to Posting date and Records to include. */}
    ![The Post write-back proposals dialog](./images/finops-post-write-back-proposals-1.png)
 
 2. Set the posting date
@@ -59,7 +58,7 @@ Use this task to post the remaining Created transactions and settle their write-
    - Advance tax transactions with advance tax transactions.
    - Non-advance-tax transactions with non-advance-tax transactions.
 
-   If the invoice cannot be fully settled, the system rolls back the posting. The line remains in Created status and the reason appears in **Error message**.
+   If the invoice cannot be fully settled, the system rolls back the posting. The line remains in Created status, and the reason appears in **Error message**.
 
 6. Check the results
 
