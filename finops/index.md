@@ -13,3 +13,6 @@ Use the sidebar to find help by topic, or use the search bar to find what you ne
 {/* Hidden until write-back pages are validated and published.
 - **[Write-back of unclaimed fee advances](./16-Write-Back/03-create-write-back-proposals.md)**: create, review and post proposals for eligible student credits and advance tax.
 */}
+{/* Hidden until write-off pages are validated and published.
+- **[Write-off of aged student balances](./17-Write-Off/03-create-write-off-proposals.md)**: create, review and post controlled write-off proposals for eligible student vouchers.
+*/}

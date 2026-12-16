@@ -621,3 +621,55 @@ Common problems in Dynamics 365 Finance & Operations and how to resolve them. Us
 **Cause** — The write-back template line has no valid main account, or the package is an earlier version that does not retain the account correctly.
 
 **Fix** — Check the write-back template line and enter a valid other income main account. Use package v9 or later.
+
+{/* Hidden until write-off pages are validated and published.
+## Write-off
+
+### The Write-off ID number sequence is not set up
+
+**Cause** — No number sequence is assigned to the Write-off ID reference.
+
+**Fix** — Go to **Academic management ▸ Setup ▸ Fee schedule parameters** and assign a number sequence to **Write-off ID** under **Number sequences**. If the reference is missing, ask the system administrator to register it once for the environment.
+
+### The eligible posting profiles are not set up
+
+**Cause** — The normal posting profile or prepayment journal voucher posting profile is missing.
+
+**Fix** — Go to **Credit and collections ▸ Setup ▸ Accounts receivable parameters ▸ Ledger and sales tax ▸ Posting**. Set **Posting profile** and **Posting profile with prepayment journal voucher**.
+
+### The write-off journal name or journal settings are invalid
+
+**Cause** — The write-off journal name is missing, is not of type Daily or does not have a voucher series.
+
+**Fix** — Go to **Credit and collections ▸ Setup ▸ Accounts receivable parameters ▸ Collections** and set **Write-off journal**. Then open the journal name under **General ledger ▸ Journal setup ▸ Journal names** and confirm it is of type **Daily** with a voucher series.
+
+### The write-off reason or offset account is missing
+
+**Cause** — The default write-off reason or the main account next to the reason is not set up.
+
+**Fix** — Go to **Credit and collections ▸ Setup ▸ Accounts receivable parameters ▸ Collections**. Select an existing **Default write-off reason**, then enter a valid main account in **Offset account**.
+
+### A voucher is no longer open
+
+**Cause** — The voucher was settled after the write-off proposal was created.
+
+**Fix** — Remove the line or leave it in the proposal. The voucher cannot be written off while it is no longer open.
+
+### A voucher balance changed side
+
+**Cause** — The voucher changed from debit to credit, or from credit to debit, after the proposal was created.
+
+**Fix** — Remove the line and create a new proposal if the voucher should be considered under the current balance side.
+
+### A voucher is marked for settlement elsewhere
+
+**Cause** — The voucher is marked for settlement in another journal or document.
+
+**Fix** — Clear the settlement marking in the other journal or payment, then run **Post Write-off proposals** again.
+
+### A write-off proposal cannot be cancelled
+
+**Cause** — The proposal is not in Created or Journal created status, or it contains posted lines.
+
+**Fix** — Cancel only proposals in **Created** or **Journal created** status that have no posted lines.
+*/}

@@ -230,4 +230,6 @@ Terms used across Dynamics 365 Finance & Operations and this guide.
 | Outstanding Credit Balance | An open customer credit, such as an unapplied payment or deposit, that is eligible for write-back when it is not on the advance tax posting profile. |
 | Write-back | The process of moving unclaimed student credit balances and advance tax to other income and reversing related advance tax. |
 | Write-back Proposal | One proposal created for a student. It contains the student's eligible open credit and advance tax transactions and has status Created, Posted or Cancelled. |
-| Write-off | The process of removing an unrecoverable debt from accounts receivable. Processed through the Customer Credit and Collections workspace using a write-off journal, which is submitted for approval via workflow before posting to the general ledger. |
+| Write-off | The process of writing off aged outstanding student debit or eligible credit balances through a controlled proposal and journal process. |
+| Write-off ID | The unique identifier assigned to each write-off proposal. |
+| Write-off Proposal | A proposal that contains one student's eligible open vouchers and the audit criteria used to create it. |
