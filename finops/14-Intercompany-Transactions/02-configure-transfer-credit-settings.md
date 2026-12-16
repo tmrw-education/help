@@ -17,7 +17,7 @@ Complete these settings in every school involved in a credit transfer. The syste
 
 1. Configure Accounts receivable parameters
 
-   Open Accounts receivable parameters and complete the following fields:
+   Open **Accounts receivable ▸ Setup ▸ Accounts receivable parameters** and complete the following fields:
 
    - **Advance tax posting profile**: identifies advance tax invoices and their reversals.
    - **Transfer credit balance to contact**: the email template used for a student or sibling transfer.
