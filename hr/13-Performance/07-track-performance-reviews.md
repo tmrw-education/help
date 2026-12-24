@@ -16,11 +16,19 @@ The Reviews list is where Human Resources (HR) confirms the batch job worked and
 
 1. Open the Reviews list
 
-   In Dynamics 365 (D365), go to **Human Resources ▸ Performance ▸ Reviews**. If you just ran the batch job, refresh the list to load the new records.
+   In Dynamics 365 (D365), go to **Human resources ▸ Performance ▸ Reviews**. If you just ran the batch job, refresh the list to load the new records.
+
+   Filter by performance year, review stage and review status, or by any of the employee columns, to narrow the list.
 
    ![The Reviews list in D365 showing review records and their statuses](./images/track-performance-reviews-1.png)
 
-2. Check a review's status
+2. Check a review's stage and status
+
+   Each review belongs to a stage of the performance cycle:
+
+   - **Goal Setting**: the employee and manager agree the performance objectives. There are no ratings at this stage.
+   - **Mid-Year Review**: they review progress against the objectives.
+   - **End-of-Year Review**: they assess performance and record ratings. Where calibration applies, the final rating reflects the calibration outcome.
 
    The status tells you where the review has reached:
 

@@ -653,3 +653,70 @@ Common problems in Dynamics 365 Human Resources (HR) and how to resolve them. Us
 **Cause** — EmployeeXP refreshes on an interval rather than instantly.
 
 **Fix** — Allow about five minutes and refresh. The interval is deliberate — the attendance feed arrives once a day, so a shorter refresh would cost performance for no benefit.
+
+{/* Hidden until the hr/15-Reports pages are published (they are draft: true, waiting on screenshots and SME review). Then unhide this whole section, and convert it to problem pages if Troubleshooting has moved to the folder format by then.
+
+---
+
+## Reports
+
+### A report is missing from my menu
+
+**Cause** — Each report has its own menu item, secured by a view-only privilege. Your security roles don't include the duty for that report in this legal entity.
+
+**Fix** — Ask your security administrator to check your role assignment for the legal entity. Every report is on the **TMRW HR reports** role; **Basic employee details**, **Health card expiry**, **Leave taken summary** and **Employee compensation and benefits inquiry** are also on **TMRW Human resource**; the two questionnaire inquiries are on **TMRW Questionnaire**.
+
+### The position, staff level or category is blank for an employee
+
+**Cause** — The employee has no primary position, and no active position assignment. The newer inquiries fall back to the first active position; older reports show only the primary position.
+
+**Fix** — Check the employee's position assignments and make sure one is marked as primary and is active on the report date. Then check that the position has a staff category and staff level.
+
+### An employee's leave isn't in the Leave taken summary
+
+**Cause** — Only requests with the status **Completed** count, and cancelled days are removed.
+
+**Fix** — Check the request's status, and whether a later cancellation exists for that day. Draft, submitted, in-review, approved, denied and cancelled requests aren't counted.
+
+### The Employee compensation and benefits total doesn't match the Reward statement summary
+
+**Cause** — The inquiry values concessions with the Staff tuition concession report rule (every concession in force), while the summary applies the concession engine rule.
+
+**Fix** — Nothing to fix: the two totals are worked out differently. Compare the component columns instead, which add up to the matching summary columns.
+
+### A payroll disbursement shows a small amount early in the year
+
+**Cause** — Payroll disbursements on the reward statement are year to date, from 1 January to the as-of date. They aren't annualised.
+
+**Fix** — Nothing to fix. The amount grows as more disbursements fall inside the year.
+
+### Health card expiry shows no expiry columns
+
+**Cause** — No identification type has **Expiry tracking** set to **Yes**.
+
+**Fix** — Go to **Human resources ▸ Setup ▸ Identification types** and set **Expiry tracking** to **Yes** on the types to track, such as **Health card** and **RTA permit**.
+
+### Document expiry unit is empty
+
+**Cause** — The unit view shows employees whose visa issue unit is the legal entity you're working in. **Visa issue unit** isn't filled on the employees' visa information.
+
+**Fix** — Fill **Visa issue unit** on each employee's visa information.
+
+### The DEWA Ejari report shows a warning instead of results
+
+**Cause** — The report recognises DEWA and Ejari documents by their identification type setup, and those types aren't set up.
+
+**Fix** — Ask HR setup to create or flag the DEWA and Ejari identification types, then run the report again.
+
+### The Questionnaire response inquiry is empty
+
+**Cause** — No questionnaire is chosen. Responses are read one questionnaire at a time, so the list stays empty until you choose one.
+
+**Fix** — Choose a questionnaire in **Questionnaire**.
+
+### A report figure still looks wrong
+
+**Cause** — Usually a filter, the as-of date, or a setup value the report depends on.
+
+**Fix** — Check the filters and as-of date first, then the setup: the position's staff category, the identification type flags, the leave type's **Include in perfect attendance** setting, or the component's **Is airfare** flag. If the data looks right and the result still doesn't, contact the HR systems team with the report name, legal entity, filters used and an example employee.
+*/}

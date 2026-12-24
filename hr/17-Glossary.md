@@ -294,3 +294,26 @@ Terms used across Dynamics 365 Human Resources (HR) and this guide.
 | Working Unit | A field on the employee visa information record identifying the unit the employee works within. |
 | Workflow | The configured approval routing applied to a request type or probation review. **View History** traces each action taken and which conditions evaluated true or false. |
 | WSO | An organisational unit code that appears in visa issuing-authority fields and in approval group names such as **WSO HRBP approval group**. |
+
+{/* Hidden until the hr/15-Reports pages are published (they are draft: true, waiting on screenshots and SME review). Then move each row below into the table under its letter, in alphabetical order. Add the letter links for J if needed.
+
+[A] | As-of Date | The date a report works its figures out on, such as the active employee count, reward statement or airfare report. It usually defaults to today. |
+[D] | DEWA | Dubai Electricity and Water Authority. A DEWA registration is one of the accommodation documents tracked on the **DEWA Ejari report**. |
+[D] | Document Expiry Unit | The version of the Document expiry inquiry that shows employees whose **Visa issue unit** is the legal entity you're working in, wherever they're employed. Used when one entity sponsors visas for staff working in another. |
+[E] | Ejari | The Dubai tenancy contract registration system. An Ejari registration is one of the accommodation documents tracked on the **DEWA Ejari report**. |
+[E] | Employee Movement Type | The value on a personnel action type that decides how its completed actions appear on the Employee movement report, such as a promotion or position change. |
+[E] | Expiry Tracking | A setting on an identification type. When set to **Yes**, the type gets its own expiry date column on the **Health card expiry** inquiry. Up to 10 types can be tracked. |
+[G] | GEMS Inquiries | The menu under **Human resources** holding the GEMS inquiries, such as Basic employee details, Document expiry, Missing documents and Health card expiry. |
+[G] | GEMS Reports | The group under **Human resources ▸ Workers ▸ Inquiries and reports** holding most of the custom GEMS HR reports. |
+[I] | Include in Perfect Attendance | A setting on a leave type. When ticked, a day of approved or completed leave of that type counts as attended on the **100% attendance** report instead of breaking it. |
+[I] | Is Airfare | A flag on a compensation component marking it as an airfare payment, such as AIF Airfare Allowance. The airfare report uses it to find the last airfare paid date. |
+[L] | Lines in Other Currencies | A column on the reward statement reports counting the reward lines held in a currency other than the company currency. Those lines aren't added to the totals. |
+[L] | LOP | Loss of pay. On the leave and attendance calendar, a past working day with no attendance and no leave. |
+[N] | Net Leave Taken | Completed leave after cancellations are taken off. For each employee, leave type and day, the latest completed request wins, and a zero-day request cancels the day. Used by the Leave taken summary. |
+[P] | Past Employee | On the staff list export, someone whose latest employment in the legal entity is an **Employee** employment that ended before today. Someone rehired since counts as current. |
+[P] | Primary Position | The position marked as primary on an employee's position assignments. Reports take position, staff level, staff category and department from it; newer inquiries fall back to the first current position when there's none. |
+[T] | Transfer Out | A row on the Employee movement report for an employee who moved to a legal entity you didn't select. It appears in the legal entity they left, with **Transfer to LE** filled. |
+[V] | Visa Information | A flag on an identification type marking it as a visa-related document. These types are the ones checked by the Document expiry and Missing documents inquiries. |
+
+Also review when publishing: the live **Reward Type** row lists only Fixed Allowance, Living or Other. The reports guide lists Basic salary, Living allowance, Fixed allowance, Other allowance, Variable pay and Benefit, and says components with no reward type appear in their own summary column. Confirm and update that row.
+*/}
