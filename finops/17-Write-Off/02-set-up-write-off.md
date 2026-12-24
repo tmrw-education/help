@@ -23,12 +23,9 @@ Complete this setup in each legal entity before running the write-off process. T
 
    If **Write-off ID** is not available, ask the system administrator to register the number sequence reference once in the environment.
 
-   {/* SCREENSHOT: Fee schedule parameters Number sequences page. Mark Write-off ID and the assigned number sequence. */}
-   ![The Fee schedule parameters Number sequences page](./images/finops-set-up-write-off-1.png)
-
 2. Configure the eligible posting profiles
 
-   Go to **Credit and collections ▸ Setup ▸ Accounts receivable parameters** and open **Ledger and sales tax ▸ Posting**.
+   Go to **Credit and collections ▸ Setup ▸ Accounts receivable parameters** and open **Ledger and sales tax ▸ General**.
 
    Set:
 
