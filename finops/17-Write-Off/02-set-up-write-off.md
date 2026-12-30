@@ -21,7 +21,7 @@ Complete this setup in each legal entity before running the write-off process. T
 
    Assign a number sequence to **Write-off ID**. The sequence creates identifiers such as WSO-WO-000000006.
 
-   If **Write-off ID** is not available, ask the system administrator to register the number sequence reference once in the environment.
+   If **Write-off ID** is not available, ask the system administrator to register the number sequence reference in the environment once.
 
 2. Configure the eligible posting profiles
 
@@ -34,12 +34,11 @@ Complete this setup in each legal entity before running the write-off process. T
 
    Vouchers on other posting profiles are ignored when proposals are created and are rejected again during posting.
 
-   {/* SCREENSHOT: Accounts receivable parameters Posting setup. Mark both posting profile fields. */}
-   ![The eligible posting profile fields](./images/finops-set-up-write-off-2.png)
+   ![The eligible posting profile fields](./images/set-up-write-off-2.png)
 
 3. Configure the write-off journal
 
-   Go to **Credit and collections ▸ Setup ▸ Accounts receivable parameters** and open **Collections**.
+   Go to **Accounts receivable ▸ Setup ▸ Accounts receivable parameters** and open **Collections**.
 
    In **Write-off**, set:
 
@@ -51,8 +50,7 @@ Complete this setup in each legal entity before running the write-off process. T
 
    Default financial dimensions on the write-off journal name fill dimensions that remain empty after the voucher and customer dimensions are applied.
 
-   {/* SCREENSHOT: Accounts receivable parameters Collections section. Mark the three Write-off fields. */}
-   ![The write-off journal, reason and offset account setup](./images/finops-set-up-write-off-3.png)
+   ![The write-off journal, reason and offset account setup](./images/set-up-write-off-3.png)
 
 4. Confirm the journal name setup
 
@@ -67,4 +65,4 @@ Complete this setup in each legal entity before running the write-off process. T
    - **GT_WriteOffMaintain**: full access to create, review, cancel, remove lines and post proposals.
    - **GT_WriteOffView**: read-only access to the review form.
 
-   System administrators see the menu items automatically. Other users need a security role containing one of these duties.
+   System administrators automatically see the menu items. Other users need a security role containing one of these duties.
