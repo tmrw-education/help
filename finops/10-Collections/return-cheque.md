@@ -62,3 +62,5 @@ Use the Payment cancellation function to return a normal or postdated cheque tha
    If processing fails, fix the cause shown on the **Status** or **History** tab, then select **Reprocess**. A completed stage or posted journal is not repeated.
 
 This page covers the Payment cancellation cheque return flow. It is separate from the [Cancel a Cheque — Insufficient Funds (NSF)](./cancel-cheque-nsf.md) process, which applies an NSF fee after an insufficient-funds reversal.
+
+For a cheque return recorded manually through the **AMPDC** customer payment journal, use [Process a Cheque Return with Customer Payment Journal](./process-cheque-return-customer-payment-journal.md).
