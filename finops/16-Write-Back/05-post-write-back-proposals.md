@@ -1,5 +1,4 @@
 ---
-draft: true
 id: post-write-back-proposals
 summary:
   - "Enter a posting date in an open ledger period and post only selected Created proposals."

@@ -1,5 +1,4 @@
 ---
-draft: true
 id: create-write-back-proposals
 summary:
   - "Open **Create write-back proposals**, enter the cut-off date and aging period, and add optional filters."

@@ -1,5 +1,4 @@
 ---
-draft: true
 id: set-up-write-back
 summary:
   - "Configure the advance tax posting profile, write-back template and number sequence for each legal entity."

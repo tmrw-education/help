@@ -1,5 +1,4 @@
 ---
-draft: true
 id: review-write-back-proposals
 summary:
   - "Open **Review and process write-back proposals** and filter proposals by the customer or another column."
